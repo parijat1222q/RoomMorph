@@ -22,7 +22,7 @@ RoomMorph is an AI-powered interior design web application that allows users to 
 ## Getting Started
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/roommorph.git
+   git clone https://github.com/parijat1222q/roommorph.git
    cd roommorph
    ```
 
